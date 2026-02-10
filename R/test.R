@@ -90,6 +90,7 @@ ghsl_pop_grid <- function(...) {
 }
 
 ghsl_pop <- function(crop, ...) {
+  stopifnot()
   df <- ghsl_pop()
 }
 
