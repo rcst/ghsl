@@ -89,6 +89,10 @@ ghsl_pop_grid <- function(...) {
   df$url <- html_attr(g, name = "href")
 }
 
+ghsl_pop <- function(crop, ...) {
+  df <- ghsl_pop()
+}
+
 # needs to be valid
 # st_bbox(df)
 # st_is_valid(df)

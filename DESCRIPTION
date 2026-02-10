@@ -1,9 +1,18 @@
 Package: ghsl
 Type: Package
-Title: What the Package Does (Short Line)
+Title: Global Human Settlement Layer data access
 Version: 1.0
 Date: 2026-02-10
-Author: Who wrote it
-Maintainer: Who to complain to <yourfault@somewhere.net>
+Authors@R: 
+    c(person(given = "Eric",
+             family = "Stemmler",
+             role = c("cre", "aut"),
+             email = "stemmler.eric@gmail.com")
 Description: More about what it does (maybe more than one line).
-License: What license is it under?
+URL: https://rcst.github.io/ghsl/
+BugReports: https://github.com/rcst/ghsl/issues
+License: GPL-3
+Imports:
+    rvest
+    sf,
+    terra
